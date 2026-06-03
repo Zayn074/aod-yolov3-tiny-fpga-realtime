@@ -1,7 +1,6 @@
-AOD + YOLOv3-tiny C++ DRM/KMS 部署备份
-
+AOD + YOLOv3-tiny C++ DRM/KMS
 日期：2026-06-03
-板端部署路径：/home/root/tf_yolov3_tiny_deploy
+
 
 目录内容：
 - cpp_fb/aod_yolo_fb_cam：ARM aarch64 可执行文件。
@@ -14,7 +13,7 @@ AOD + YOLOv3-tiny C++ DRM/KMS 部署备份
 当前功能状态：
 - 显示后端：DRM/KMS，使用 /dev/dri/card0。
 - 显示缩放：fit，保持画面比例，左右留黑边，不裁剪。
-- 当前板端实际显示模式：1600x900，因为当前 DP 显示器没有宣告 1920x1080。
+- 当前板端实际显示模式：1600x900
 - 左上角叠加：只显示总 FPS 和总延迟 ms。
 - 检测框叠加：显示 pedestrian 类别和置信度。
 - KMS page flip：非阻塞，主循环不再被 DP 翻页节拍锁到 10 FPS。
